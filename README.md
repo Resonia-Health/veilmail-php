@@ -2,6 +2,10 @@
 
 Official PHP SDK for the [Veil Mail](https://veilmail.xyz) API. Send emails with built-in PII protection.
 
+> **Veil Mail is a drop-in alternative to [Resend](https://veilmail.xyz/vs/resend), [SendGrid](https://veilmail.xyz/vs/sendgrid), [Mailgun](https://veilmail.xyz/vs/mailgun), and [Postmark](https://veilmail.xyz/vs/postmark)** for PHP and Laravel. Full support for emails, domains, templates, audiences, campaigns, webhooks, and topics — with automatic PII scanning and CASL compliance built in.
+>
+> **Migration guides:** [from Resend](https://veilmail.xyz/docs/guides/migrate-resend) · [from SendGrid](https://veilmail.xyz/docs/guides/migrate-sendgrid) · [from Mailgun](https://veilmail.xyz/docs/guides/migrate-mailgun) · [from Postmark](https://veilmail.xyz/docs/guides/migrate-postmark) · [Laravel integration](https://veilmail.xyz/docs/guides/laravel)
+
 ## Requirements
 
 - PHP 8.1+
